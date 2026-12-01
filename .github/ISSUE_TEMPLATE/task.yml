@@ -1,0 +1,76 @@
+name: Task or maintenance
+description: Planned work such as a refactor, dependency update, CI change, or cleanup
+title: "[Task]: "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Use this form for planned work that isn't a bug or a user-facing feature. A clear scope and a way to tell when it's done keep tasks small and finishable.
+
+  - type: dropdown
+    id: kind
+    attributes:
+      label: Type of work
+      options:
+        - "Refactor or technical debt"
+        - "Dependency or tooling update"
+        - "CI, build or release"
+        - "Testing or quality"
+        - "Performance or reliability"
+        - "Cleanup or chore"
+        - "Other"
+    validations:
+      required: true
+
+  - type: textarea
+    id: goal
+    attributes:
+      label: Goal
+      description: What should be true when this is finished, and why does it matter?
+    validations:
+      required: true
+
+  - type: textarea
+    id: scope
+    attributes:
+      label: Scope
+      description: What is included, and what is explicitly out of scope?
+      placeholder: |
+        In scope:
+        - ...
+
+        Out of scope:
+        - ...
+    validations:
+      required: false
+
+  - type: textarea
+    id: done
+    attributes:
+      label: How will we know it's done?
+      description: A checklist of observable outcomes.
+      placeholder: |
+        - [ ] ...
+        - [ ] Tests pass
+        - [ ] Documentation updated if needed
+    validations:
+      required: true
+
+  - type: dropdown
+    id: priority
+    attributes:
+      label: Priority
+      options:
+        - "Low"
+        - "Medium"
+        - "High"
+    validations:
+      required: false
+
+  - type: textarea
+    id: links
+    attributes:
+      label: Related issues, pull requests and dependencies
+      description: Anything this depends on or blocks.
+    validations:
+      required: false
