@@ -1,0 +1,119 @@
+name: Feature request
+description: Propose a new capability or an improvement to existing behavior
+title: "[Feature]: "
+labels: ["enhancement"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for the idea. It's much easier to evaluate a request that explains the problem first than one that only describes a solution.
+
+        Submitting a request does not guarantee that it will be accepted or implemented.
+
+  - type: checkboxes
+    id: preflight
+    attributes:
+      label: Before you submit
+      options:
+        - label: I searched open and closed issues and found no similar request
+          required: true
+        - label: I checked the documentation and this is not already possible
+          required: false
+
+  - type: textarea
+    id: problem
+    attributes:
+      label: What problem are you trying to solve?
+      description: Describe the situation, who is affected, and why it matters. Focus on the need, not the implementation.
+      placeholder: As a [type of user], I need to ... because ...
+    validations:
+      required: true
+
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed solution
+      description: How do you imagine this working? Include examples, sample usage or mockups if you have them.
+    validations:
+      required: true
+
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Alternatives considered
+      description: Other approaches, workarounds, or existing tools you tried, and why they fall short.
+    validations:
+      required: false
+
+  - type: textarea
+    id: acceptance
+    attributes:
+      label: How will we know it's done?
+      description: A short list of observable outcomes that would make this request complete.
+      placeholder: |
+        - [ ] ...
+        - [ ] ...
+    validations:
+      required: false
+
+  - type: dropdown
+    id: reach
+    attributes:
+      label: Who benefits?
+      options:
+        - "Just me"
+        - "A specific group of users"
+        - "Most users"
+        - "Not sure"
+    validations:
+      required: false
+
+  - type: dropdown
+    id: urgency
+    attributes:
+      label: How important is this to you?
+      options:
+        - "Nice to have"
+        - "Important"
+        - "Blocking my use of the project"
+    validations:
+      required: false
+
+  - type: dropdown
+    id: breaking
+    attributes:
+      label: Could this break existing behavior?
+      options:
+        - "No, it is purely additive"
+        - "Possibly"
+        - "Yes"
+        - "Not sure"
+    validations:
+      required: false
+
+  - type: textarea
+    id: extra
+    attributes:
+      label: Additional context
+      description: Links, prior art in other projects, diagrams, or anything else that helps.
+    validations:
+      required: false
+
+  - type: dropdown
+    id: contribute
+    attributes:
+      label: Would you like to work on this?
+      options:
+        - "Yes, I can open a pull request"
+        - "Maybe, with some guidance"
+        - "No, I am only suggesting it"
+    validations:
+      required: false
+
+  - type: checkboxes
+    id: conduct
+    attributes:
+      label: Code of Conduct
+      options:
+        - label: I agree to follow the [Code of Conduct](https://github.com/sharadverma638/.github/blob/main/CODE_OF_CONDUCT.md)
+          required: true

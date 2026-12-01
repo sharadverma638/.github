@@ -1,0 +1,33 @@
+name: Question
+description: Ask how to use something or get help
+title: "[Question]: "
+labels: ["question"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Please read the README and search existing issues first. See [Getting help](https://github.com/sharadverma638/.github/blob/main/SUPPORT.md) for tips on asking a good question.
+
+  - type: textarea
+    id: question
+    attributes:
+      label: What are you trying to do?
+      description: Describe your goal and what you tried, including exact error messages.
+    validations:
+      required: true
+
+  - type: textarea
+    id: environment
+    attributes:
+      label: Environment
+      description: Version, OS, how you installed it. Skip what doesn't apply.
+    validations:
+      required: false
+
+  - type: checkboxes
+    id: conduct
+    attributes:
+      label: Code of Conduct
+      options:
+        - label: I agree to follow the [Code of Conduct](https://github.com/sharadverma638/.github/blob/main/CODE_OF_CONDUCT.md)
+          required: true

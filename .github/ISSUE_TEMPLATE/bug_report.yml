@@ -1,0 +1,134 @@
+name: Bug report
+description: Something is broken, behaves unexpectedly, or stopped working after a change
+title: "[Bug]: "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for taking the time to report this. The clearer the report, the faster it can be fixed.
+
+        **Security problem? Please don't use this form.** Follow the [security policy](https://github.com/sharadverma638/.github/blob/main/SECURITY.md) so it can be handled privately.
+
+  - type: checkboxes
+    id: preflight
+    attributes:
+      label: Before you submit
+      options:
+        - label: I searched open and closed issues and found no duplicate
+          required: true
+        - label: I reproduced this on the latest release or the default branch
+          required: false
+        - label: This report contains no passwords, tokens, keys or personal data
+          required: true
+
+  - type: input
+    id: area
+    attributes:
+      label: Area or component
+      description: Which part of the project is affected?
+      placeholder: "e.g. API, CLI, web UI, build pipeline, docs site, deployment"
+    validations:
+      required: false
+
+  - type: dropdown
+    id: severity
+    attributes:
+      label: Impact
+      description: How badly does this affect you?
+      options:
+        - "Critical: data loss, outage, or no workaround"
+        - "High: a major feature is broken"
+        - "Medium: broken, but a workaround exists"
+        - "Low: minor or cosmetic"
+        - "Not sure"
+    validations:
+      required: false
+
+  - type: textarea
+    id: summary
+    attributes:
+      label: What is happening?
+      description: Describe the problem clearly and concisely.
+      placeholder: When I do X, Y happens.
+    validations:
+      required: true
+
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      description: The smallest set of steps that reliably triggers the problem. A link to a minimal example repository is ideal.
+      placeholder: |
+        1. Start from a clean state
+        2. Run or open '...'
+        3. Do '...'
+        4. Observe the problem
+    validations:
+      required: true
+
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected behavior
+      description: What should have happened instead?
+    validations:
+      required: true
+
+  - type: textarea
+    id: environment
+    attributes:
+      label: Environment
+      description: Anything that could affect the result. Skip the parts that don't apply.
+      placeholder: |
+        - Version or commit:
+        - OS and version:
+        - Runtime, language or browser version:
+        - Install method or deployment (local, container, cloud):
+        - Relevant configuration:
+    validations:
+      required: false
+
+  - type: textarea
+    id: logs
+    attributes:
+      label: Logs or stack traces
+      description: Paste text output here (it is formatted as code). Remove any secrets first.
+      render: shell
+    validations:
+      required: false
+
+  - type: textarea
+    id: screenshots
+    attributes:
+      label: Screenshots
+      description: Drag and drop images here if they help. Hide or blur any secrets or personal data first.
+    validations:
+      required: false
+
+  - type: textarea
+    id: extra
+    attributes:
+      label: Workaround and additional context
+      description: Did this work in an earlier version? Have you found a workaround? Any related issues or pull requests?
+    validations:
+      required: false
+
+  - type: dropdown
+    id: contribute
+    attributes:
+      label: Can you help fix this?
+      options:
+        - "Yes, I can open a pull request"
+        - "Maybe, with some guidance"
+        - "No, I am only reporting it"
+    validations:
+      required: false
+
+  - type: checkboxes
+    id: conduct
+    attributes:
+      label: Code of Conduct
+      options:
+        - label: I agree to follow the [Code of Conduct](https://github.com/sharadverma638/.github/blob/main/CODE_OF_CONDUCT.md)
+          required: true
